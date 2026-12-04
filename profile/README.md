@@ -181,6 +181,7 @@ so the space is left empty rather than filled.
 
 We publish what we learn, including the parts that did not work.
 
+- [A new open-weights model every few weeks: how we decide whether to use one](https://dev.to/2sdtechnologiesdotcom/a-new-open-weights-model-every-few-weeks-how-we-decide-whether-to-use-one-2445)
 - [We stopped trusting our model's citations, so we check them in code](https://dev.to/2sdtechnologiesdotcom/we-stopped-trusting-our-models-citations-so-we-check-them-in-code-3j0a)
 - [A document assistant that won't answer without a source](https://2sdtechnologies.com/insights/private-document-qa-2026?utm_source=github&utm_medium=readme&utm_campaign=org-profile)
 - [Accessibility testing for the documents your customers actually receive](https://2sdtechnologies.com/insights/document-accessibility-testing-2026?utm_source=github&utm_medium=readme&utm_campaign=org-profile)
